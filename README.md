@@ -41,7 +41,7 @@ A lightweight WordPress developer utility plugin for diagnostics and workflow im
 
 ## Screenshots
 
-![WP Dev Tools Dashboard](screenshots/dashboard.png)
+![WP Dev Tools Dashboard](screenshots/dashboard.jpg)
 
 ## License
 
