@@ -1,0 +1,28 @@
+.wp-dev-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.wp-dev-tools-card {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.wp-dev-tools-card h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.wp-dev-tools-card table {
+  margin-top: 15px;
+}
+
+.wp-dev-tools-card .button {
+  margin-right: 8px;
+  margin-top: 10px;
+}
